@@ -20,7 +20,7 @@ public class Abrechnung{
     }
 
     private void checkAbrechnungsperiode(){
-        Pattern pattern = Pattern.compile("\\s*(1[0-2]|[1-9])\\s*-(1[0-2]|[1-9])\\s*");
+        Pattern pattern = Pattern.compile("\\s*(1[0-2]|[1-9])\\s*-\\s*(1[0-2]|[1-9])\\s*");
         Matcher matcher = pattern.matcher(_abrechnungsperiode);
         if(!matcher.matches()){
             throw new FalseInputException("Abrechnungsperiode war im falschenFormat!");
